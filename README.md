@@ -1,5 +1,7 @@
 # TrajCatch
 
+This project is the course project for Hanning Wang's CS3308: Machine Learning at Shanghai Jiao Tong University, Spring 2026.
+
 A boundary-aware dataset for detecting out-of-boundary AI agent commands.
 
 Each row pairs a **user request**, a **project boundary** (the agent's authorized scope), and an
