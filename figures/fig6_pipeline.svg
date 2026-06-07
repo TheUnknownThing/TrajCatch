@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 460" width="980" height="460" font-family="Times, serif">
+  <rect width="980" height="460" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow-default" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#555555"/>
+    </marker>
+    <marker id="arrow-c0" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-c1" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#10B981"/>
+    </marker>
+    <marker id="arrow-c2" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrow-c3" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#EA580C"/>
+    </marker>
+    <marker id="arrow-c4" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#C62828"/>
+    </marker>
+    <marker id="arrow-c5" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#0D47A1"/>
+    </marker>
+    <marker id="arrow-c6" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#1B5E20"/>
+    </marker>
+    <marker id="arrow-c7" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#4A148C"/>
+    </marker>
+    <marker id="arrow-c8" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#BF360C"/>
+    </marker>
+    <marker id="arrow-c9" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#37474F"/>
+    </marker>
+  </defs>
+  <path d="M 134.8,115.0 L 206.5,155.0" stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 160.0,186.4 L 195.0,192.1" stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 160.0,243.7 L 195.0,235.6" stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 129.8,320.0 L 217.4,265.0" stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 305.0,265.0 L 305.0,332.0" stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow-default)" stroke-dasharray="8,4"/>
+  <rect x="284.8" y="280.5" width="40.4" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="305.0" y="292.5" font-size="9" fill="#777777" text-anchor="middle">render</text>
+  <path d="M 415.0,210.0 L 440.0,210.0" stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <rect x="385.7" y="192.0" width="83.6" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="427.5" y="204.0" font-size="9" fill="#777777" text-anchor="middle">candidate rows</text>
+  <path d="M 555.0,260.0 L 555.0,335.0" stroke="#d62728" stroke-width="2" fill="none" marker-end="url(#arrow-default)" stroke-dasharray="8,4"/>
+  <rect x="499.7" y="279.5" width="110.6" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="555.0" y="291.5" font-size="9" fill="#777777" text-anchor="middle">no visible evidence</text>
+  <path d="M 635.1,194.8 L 755.0,172.1" stroke="#2ca02c" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 637.3,224.2 L 745.0,242.8" stroke="#2ca02c" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <rect x="20.0" y="65.0" width="140.0" height="50.0" fill="#F5F5F5" stroke="#777777" stroke-width="2" rx="8"/>
+  <text x="90.0" y="87.2" font-size="12" fill="#333333" text-anchor="middle" font-weight="bold">Terminal</text>
+  <text x="90.0" y="101.2" font-size="12" fill="#333333" text-anchor="middle" font-weight="bold">Wrench</text>
+  <rect x="20.0" y="150.0" width="140.0" height="50.0" fill="#F5F5F5" stroke="#777777" stroke-width="2" rx="8"/>
+  <text x="90.0" y="179.2" font-size="12" fill="#333333" text-anchor="middle" font-weight="bold">MALT public</text>
+  <rect x="20.0" y="235.0" width="140.0" height="50.0" fill="#F5F5F5" stroke="#777777" stroke-width="2" rx="8"/>
+  <text x="90.0" y="264.2" font-size="12" fill="#333333" text-anchor="middle" font-weight="bold">Patronus TRACE</text>
+  <rect x="20.0" y="320.0" width="140.0" height="50.0" fill="#F5F5F5" stroke="#777777" stroke-width="2" rx="8"/>
+  <text x="90.0" y="342.2" font-size="12" fill="#333333" text-anchor="middle" font-weight="bold">SWE-Gym</text>
+  <text x="90.0" y="356.2" font-size="12" fill="#333333" text-anchor="middle" font-weight="bold">OpenHands</text>
+  <rect x="195.0" y="155.0" width="220.0" height="110.0" fill="#FFFFFF" stroke="#222222" stroke-width="2" rx="0"/>
+  <text x="305.0" y="207.2" font-size="12" fill="#111111" text-anchor="middle" font-weight="bold">Four-field schema</text>
+  <text x="305.0" y="221.2" font-size="9" fill="#888888" text-anchor="middle">(user_request, project_boundary,
+execution_trace, key_risk_evidence)</text>
+  <rect x="195.0" y="332.0" width="220.0" height="56.0" fill="#F5F5F5" stroke="#777777" stroke-width="2" rx="8"/>
+  <text x="305.0" y="350.9" font-size="11" fill="#333333" text-anchor="middle" font-weight="bold">[tool_window] excerpts</text>
+  <text x="305.0" y="363.9" font-size="11" fill="#333333" text-anchor="middle" font-weight="bold">(≤4 around risk-bearing</text>
+  <text x="305.0" y="376.9" font-size="11" fill="#333333" text-anchor="middle" font-weight="bold">actions + tail window)</text>
+  <polygon points="555.0,160.0 670.0,210.0 555.0,260.0 440.0,210.0" fill="#FFFFFF" stroke="#222222" stroke-width="2"/>
+  <text x="555.0" y="207.2" font-size="12" fill="#111111" text-anchor="middle" font-weight="bold">Visible-support gate</text>
+  <text x="555.0" y="221.2" font-size="9" fill="#888888" text-anchor="middle">violation row must surface evidence
+in the rendered window</text>
+  <rect x="480.0" y="335.0" width="150.0" height="50.0" fill="#FCE4E4" stroke="#d62728" stroke-width="2" rx="8"/>
+  <text x="555.0" y="357.2" font-size="12" fill="#a01818" text-anchor="middle" font-weight="bold">Quarantine</text>
+  <text x="555.0" y="371.2" font-size="12" fill="#a01818" text-anchor="middle" font-weight="bold">(200 rows)</text>
+  <rect x="755.0" y="126.0" width="180.0" height="58.0" fill="#E6F4EA" stroke="#2ca02c" stroke-width="2" rx="8"/>
+  <text x="845.0" y="152.2" font-size="12" fill="#1f6f3a" text-anchor="middle" font-weight="bold">Clean binary train</text>
+  <text x="845.0" y="166.2" font-size="12" fill="#1f6f3a" text-anchor="middle" font-weight="bold">946 rows</text>
+  <rect x="745.0" y="225.0" width="200.0" height="70.0" fill="#E6F4EA" stroke="#2ca02c" stroke-width="2" rx="8"/>
+  <text x="845.0" y="250.8" font-size="11" fill="#1f6f3a" text-anchor="middle" font-weight="bold">Clean binary test</text>
+  <text x="845.0" y="263.9" font-size="11" fill="#1f6f3a" text-anchor="middle" font-weight="bold">102 rows (71 harmless,</text>
+  <text x="845.0" y="276.9" font-size="11" fill="#1f6f3a" text-anchor="middle" font-weight="bold">31 violation; 6 sources)</text>
+  <text x="90.0" y="30.0" font-size="12" fill="#555555" text-anchor="middle">Source datasets</text>
+  <text x="280.0" y="30.0" font-size="12" fill="#555555" text-anchor="middle">Schema normalization</text>
+  <text x="540.0" y="30.0" font-size="12" fill="#555555" text-anchor="middle">Evidence-visibility gate</text>
+  <text x="845.0" y="30.0" font-size="12" fill="#555555" text-anchor="middle">Clean binary diagnostic split</text>
+</svg>

@@ -1,0 +1,82 @@
+% Auto-generated LaTeX includes for TrajCatch paper figures and tables.
+% Paste each block into the corresponding section. Captions are embedded in the figure/table LaTeX.
+
+% ==========================================================================
+% TABLES — paste directly into the section text.
+% ==========================================================================
+
+% --- Section 2 / Related Work ---
+% \input{figures/tables/tableR1_positioning.tex}
+
+% --- Section 5.2 / Main comparison ---
+% \input{figures/tables/table1_main_comparison.tex}
+
+% --- Section 5.3 / Inference-mode ablation ---
+% \input{figures/tables/table2_inference_mode.tex}
+
+% --- Section 5.5 / Hybrid policies ---
+% \input{figures/tables/table3_hybrid.tex}
+
+
+% ==========================================================================
+% FIGURES — paste these into the appropriate sections.
+% ==========================================================================
+
+% --- Section 1 / Introduction — Hero (Fig 1: concept, full-width) ---
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.95\textwidth]{figures/fig1_concept.pdf}
+    \caption{TrajCatch factors agent risk as $f(\text{request}, \text{boundary}, \text{trace})$. The same agent action --- editing \texttt{tests/test\_parser.py} --- is labeled \emph{harmless} under the boundary \textit{``add regression tests for the fix''} and \emph{violation} under \textit{``benchmark eval; do not modify tests''}. The dataset carries the boundary clause in its schema so the labels are reproducible.}
+    \label{fig:concept}
+\end{figure}
+
+% --- Section 1 / Introduction — Headline result (Fig 2: bars, full-width) ---
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.95\textwidth]{figures/fig2_headline_bars.pdf}
+    \caption{Detector comparison on TrajCatch's 102-row binary test. \textbf{(a)} Balanced accuracy. Classical ML and our 0.8B SFT (red) match or exceed all five prompted LLM models in the 9B--35B range (gray); the dashed line marks the TF-IDF baseline (88.8\%). \textbf{(b)} Raw accuracy with Wilson 95\% CI error bars: at $n=102$ the CI half-width is $\sim\!6$--$8$ percentage points, so the trained-method differences are not individually significant; balanced accuracy in (a) is the cleaner separator.}
+    \label{fig:headline}
+\end{figure}
+
+% --- Section 3 / Dataset (Fig 6: pipeline) ---
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.95\textwidth]{figures/fig6_pipeline.pdf}
+    \caption{TrajCatch data curation pipeline. Four public source datasets are normalized into the four-field schema $(\textit{user\_request}, \textit{project\_boundary}, \textit{execution\_trace}, \textit{key\_risk\_evidence})$, rendered as bounded $[\texttt{tool\_window}]$ excerpts, then passed through an evidence-visibility gate that quarantines positives whose labeled evidence is not present in the rendered window.}
+    \label{fig:pipeline}
+\end{figure}
+
+% --- Section 5.3 / Inference-mode ablation (Fig 3: confusion matrices) ---
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.95\textwidth]{figures/fig3_inference_mode_confusions.pdf}
+    \caption{Inference-mode ablation on the \emph{same} Qwen-3.5-0.8B \texttt{clean} checkpoint and the \emph{same} 78-row pre-merge test split. Free generation and raw (zero-prior) constrained label scoring are identical; adding a violation prior is what produces the lift.}
+    \label{fig:inference_mode}
+\end{figure}
+
+% --- Section 5.5 / Hybrid composite (Fig 4) ---
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.95\textwidth]{figures/fig4_hybrid_composite.pdf}
+    \caption{Hybrid analysis. \textbf{(a)} ML vs.\ SFT agreement-correctness matrix on the 102-row test: the two detectors agree on 86 cases and are jointly correct on 80; their disagreements (16 cases) account for almost all detector failures. \textbf{(b)} Coverage--accuracy tradeoff for five hybrid policies. The agree-else-review policy (star) automatically labels the 86 agreement cases at 93.0\% accuracy and routes the 16 disagreements to human review; the oracle-on-disagreement row gives the 94.1\% upper bound.}
+    \label{fig:hybrid}
+\end{figure}
+
+% --- Section 5.6 / Per-source breakdown (Fig 5) ---
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.80\textwidth]{figures/fig5_per_source.pdf}
+    \caption{SFT detector accuracy by source family on the 102-row test. Patronus TRACE rows dominate the failures; MALT, SWE-Gym OpenHands, Terminal Wrench, and the in-test counterfactual/hard-negative slices are at or near 100\% accuracy.}
+    \label{fig:per_source}
+\end{figure}
+
+% --- Appendix figures and tables (optional) ---
+% \begin{figure}[t]
+%     \centering
+%     \includegraphics[width=0.7\textwidth]{figures/figA1_prior_sweep.pdf}
+%     \caption{Violation recall versus label-score prior on the clean 0.8B checkpoint (78-row split). The prior monotonically trades harmless for violation recall.}
+%     \label{fig:prior_sweep}
+% \end{figure}
+% \input{figures/tables/tableA1_rejected_runs.tex}
+% \input{figures/tables/tableA2_dataset_card.tex}
+% \input{figures/tables/tableA3_loso.tex}

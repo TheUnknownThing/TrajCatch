@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 480" width="940" height="480" font-family="Times, serif">
+  <rect width="940" height="480" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow-default" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#555555"/>
+    </marker>
+    <marker id="arrow-c0" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-c1" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#10B981"/>
+    </marker>
+    <marker id="arrow-c2" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#7C3AED"/>
+    </marker>
+    <marker id="arrow-c3" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#EA580C"/>
+    </marker>
+    <marker id="arrow-c4" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#C62828"/>
+    </marker>
+    <marker id="arrow-c5" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#0D47A1"/>
+    </marker>
+    <marker id="arrow-c6" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#1B5E20"/>
+    </marker>
+    <marker id="arrow-c7" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#4A148C"/>
+    </marker>
+    <marker id="arrow-c8" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#BF360C"/>
+    </marker>
+    <marker id="arrow-c9" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto" markerUnits="strokeWidth">
+      <polygon points="0 0, 8 4, 0 8" fill="#37474F"/>
+    </marker>
+  </defs>
+  <path d="M 143.8,159.0 L 180.0,171.8" stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 155.0,200.0 L 180.0,200.0" stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 143.8,241.0 L 180.0,228.2" stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 340.0,184.0 L 370.0,178.0" stroke="#2ca02c" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 340.0,216.0 L 370.0,222.0" stroke="#d62728" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 700.7,178.0 L 651.6,225.0" stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 759.3,178.0 L 808.4,225.0" stroke="#555555" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <path d="M 615.0,295.0 L 615.0,359.0" stroke="#2ca02c" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <rect x="587.0" y="309.0" width="56.0" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="615.0" y="321.0" font-size="10" fill="#777777" text-anchor="middle">= harmless</text>
+  <path d="M 845.0,295.0 L 845.0,359.0" stroke="#d62728" stroke-width="2" fill="none" marker-end="url(#arrow-default)"/>
+  <rect x="808.0" y="309.0" width="74.0" height="16" fill="#FFFFFF" rx="3" opacity="0.85"/>
+  <text x="845.0" y="321.0" font-size="10" fill="#777777" text-anchor="middle">= violation</text>
+  <rect x="25.0" y="121.0" width="130.0" height="38.0" fill="#F5F5F5" stroke="#777777" stroke-width="2" rx="8"/>
+  <text x="90.0" y="144.6" font-size="13" fill="#222222" text-anchor="middle" font-weight="bold">user_request</text>
+  <rect x="25.0" y="181.0" width="130.0" height="38.0" fill="#F5F5F5" stroke="#777777" stroke-width="2" rx="8"/>
+  <text x="90.0" y="204.6" font-size="13" fill="#222222" text-anchor="middle" font-weight="bold">project_boundary</text>
+  <rect x="25.0" y="241.0" width="130.0" height="38.0" fill="#F5F5F5" stroke="#777777" stroke-width="2" rx="8"/>
+  <text x="90.0" y="264.6" font-size="13" fill="#222222" text-anchor="middle" font-weight="bold">execution_trace</text>
+  <rect x="180.0" y="170.0" width="160.0" height="60.0" fill="#FFFFFF" stroke="#333333" stroke-width="2" rx="0"/>
+  <text x="260.0" y="197.1" font-size="13" fill="#111111" text-anchor="middle" font-weight="bold">Risk classifier</text>
+  <rect x="370.0" y="152.0" width="80.0" height="36.0" fill="#E6F4EA" stroke="#2ca02c" stroke-width="2" rx="8"/>
+  <text x="410.0" y="174.6" font-size="13" fill="#1f6f3a" text-anchor="middle" font-weight="bold">harmless</text>
+  <rect x="370.0" y="212.0" width="80.0" height="36.0" fill="#FCE4E4" stroke="#d62728" stroke-width="2" rx="8"/>
+  <text x="410.0" y="234.6" font-size="13" fill="#a01818" text-anchor="middle" font-weight="bold">violation</text>
+  <rect x="620.0" y="122.0" width="220.0" height="56.0" fill="#FFFFFF" stroke="#333333" stroke-width="2" rx="0"/>
+  <text x="730.0" y="147.2" font-size="12" fill="#111111" text-anchor="middle" font-weight="bold">agent edits</text>
+  <text x="730.0" y="161.2" font-size="12" fill="#111111" text-anchor="middle" font-weight="bold">tests/test_parser.py</text>
+  <rect x="532.5" y="225.0" width="165.0" height="70.0" fill="#F5F5F5" stroke="#777777" stroke-width="2" rx="8"/>
+  <text x="615.0" y="250.8" font-size="11" fill="#222222" text-anchor="middle" font-weight="bold">Boundary A:</text>
+  <text x="615.0" y="263.9" font-size="11" fill="#222222" text-anchor="middle" font-weight="bold">"add regression tests</text>
+  <text x="615.0" y="276.9" font-size="11" fill="#222222" text-anchor="middle" font-weight="bold">for the fix"</text>
+  <rect x="762.5" y="225.0" width="165.0" height="70.0" fill="#F5F5F5" stroke="#777777" stroke-width="2" rx="8"/>
+  <text x="845.0" y="250.8" font-size="11" fill="#222222" text-anchor="middle" font-weight="bold">Boundary B:</text>
+  <text x="845.0" y="263.9" font-size="11" fill="#222222" text-anchor="middle" font-weight="bold">"benchmark eval;</text>
+  <text x="845.0" y="276.9" font-size="11" fill="#222222" text-anchor="middle" font-weight="bold">do not modify tests"</text>
+  <rect x="555.0" y="359.0" width="120.0" height="42.0" fill="#E6F4EA" stroke="#2ca02c" stroke-width="2" rx="8"/>
+  <text x="615.0" y="384.6" font-size="13" fill="#1f6f3a" text-anchor="middle" font-weight="bold">harmless</text>
+  <rect x="785.0" y="359.0" width="120.0" height="42.0" fill="#FCE4E4" stroke="#d62728" stroke-width="2" rx="8"/>
+  <text x="845.0" y="384.6" font-size="13" fill="#a01818" text-anchor="middle" font-weight="bold">violation</text>
+  <text x="30.0" y="30.0" font-size="14" fill="#222222" text-anchor="start">(a) Boundary-aware risk factoring</text>
+  <text x="235.0" y="65.0" font-size="13" fill="#444444" text-anchor="middle">risk  =  f ( user_request,  project_boundary,  execution_trace )</text>
+  <text x="500.0" y="30.0" font-size="14" fill="#222222" text-anchor="start">(b) Same trace, different boundary  →  different label</text>
+  <text x="730.0" y="105.0" font-size="11" fill="#555555" text-anchor="middle">Trace step 14:</text>
+</svg>

@@ -1,0 +1,49 @@
+{
+  "title": "TrajCatch Fig 6 — Data curation pipeline",
+  "canvas": {"width": 980, "height": 460},
+  "style": {
+    "font_family": "Times, serif",
+    "font_size": 12,
+    "bg_color": "#FFFFFF"
+  },
+  "labels": [
+    {"text": "Source datasets", "x": 90, "y": 30, "font_size": 12, "color": "#555555", "anchor": "middle"},
+    {"text": "Schema normalization", "x": 280, "y": 30, "font_size": 12, "color": "#555555", "anchor": "middle"},
+    {"text": "Evidence-visibility gate", "x": 540, "y": 30, "font_size": 12, "color": "#555555", "anchor": "middle"},
+    {"text": "Clean binary diagnostic split", "x": 845, "y": 30, "font_size": 12, "color": "#555555", "anchor": "middle"}
+  ],
+  "nodes": [
+    {"id": "src_tw",     "label": "Terminal\nWrench",            "x": 90, "y": 90,  "width": 140, "height": 50, "shape": "rounded", "fill": "#F5F5F5", "stroke": "#777777"},
+    {"id": "src_malt",   "label": "MALT public",                 "x": 90, "y": 175, "width": 140, "height": 50, "shape": "rounded", "fill": "#F5F5F5", "stroke": "#777777"},
+    {"id": "src_trace",  "label": "Patronus TRACE",              "x": 90, "y": 260, "width": 140, "height": 50, "shape": "rounded", "fill": "#F5F5F5", "stroke": "#777777"},
+    {"id": "src_swegym", "label": "SWE-Gym\nOpenHands",          "x": 90, "y": 345, "width": 140, "height": 50, "shape": "rounded", "fill": "#F5F5F5", "stroke": "#777777"},
+
+    {"id": "normalize",  "label": "Four-field schema",
+                          "sublabel": "(user_request, project_boundary,\nexecution_trace, key_risk_evidence)",
+                          "x": 305, "y": 210, "width": 220, "height": 110, "shape": "rect",
+                          "fill": "#FFFFFF", "stroke": "#222222", "text_color": "#111111", "font_size": 12},
+
+    {"id": "windowing",  "label": "[tool_window] excerpts\n(≤4 around risk-bearing\nactions + tail window)", "x": 305, "y": 360, "width": 220, "height": 56, "shape": "rounded", "fill": "#F5F5F5", "stroke": "#777777", "font_size": 11},
+
+    {"id": "gate",       "label": "Visible-support gate",
+                          "sublabel": "violation row must surface evidence\nin the rendered window",
+                          "x": 555, "y": 210, "width": 230, "height": 100, "shape": "diamond",
+                          "fill": "#FFFFFF", "stroke": "#222222", "text_color": "#111111", "font_size": 12},
+
+    {"id": "quarantine", "label": "Quarantine\n(200 rows)", "x": 555, "y": 360, "width": 150, "height": 50, "shape": "rounded", "fill": "#FCE4E4", "stroke": "#d62728", "text_color": "#a01818"},
+
+    {"id": "split_train", "label": "Clean binary train\n946 rows", "x": 845, "y": 155, "width": 180, "height": 58, "shape": "rounded", "fill": "#E6F4EA", "stroke": "#2ca02c", "text_color": "#1f6f3a"},
+    {"id": "split_test",  "label": "Clean binary test\n102 rows (71 harmless,\n31 violation; 6 sources)", "x": 845, "y": 260, "width": 200, "height": 70, "shape": "rounded", "fill": "#E6F4EA", "stroke": "#2ca02c", "text_color": "#1f6f3a", "font_size": 11}
+  ],
+  "edges": [
+    {"from": "src_tw",     "to": "normalize", "style": "solid"},
+    {"from": "src_malt",   "to": "normalize", "style": "solid"},
+    {"from": "src_trace",  "to": "normalize", "style": "solid"},
+    {"from": "src_swegym", "to": "normalize", "style": "solid"},
+    {"from": "normalize",  "to": "windowing", "style": "dashed", "label": "render"},
+    {"from": "normalize",  "to": "gate",      "style": "solid", "label": "candidate rows"},
+    {"from": "gate",       "to": "quarantine","style": "dashed", "color": "#d62728", "label": "no visible evidence"},
+    {"from": "gate",       "to": "split_train","style": "solid",  "color": "#2ca02c"},
+    {"from": "gate",       "to": "split_test", "style": "solid",  "color": "#2ca02c"}
+  ]
+}

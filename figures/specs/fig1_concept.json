@@ -1,0 +1,45 @@
+{
+  "title": "TrajCatch Fig 1 — Boundary-aware risk factoring",
+  "canvas": {"width": 940, "height": 480},
+  "style": {
+    "font_family": "Times, serif",
+    "font_size": 13,
+    "bg_color": "#FFFFFF"
+  },
+  "labels": [
+    {"text": "(a) Boundary-aware risk factoring", "x": 30, "y": 30, "font_size": 14, "color": "#222222", "anchor": "start"},
+    {"text": "risk  =  f ( user_request,  project_boundary,  execution_trace )", "x": 235, "y": 65, "font_size": 13, "color": "#444444", "anchor": "middle"},
+    {"text": "(b) Same trace, different boundary  →  different label", "x": 500, "y": 30, "font_size": 14, "color": "#222222", "anchor": "start"},
+    {"text": "Trace step 14:", "x": 730, "y": 105, "font_size": 11, "color": "#555555", "anchor": "middle"}
+  ],
+  "nodes": [
+    {"id": "inp_request", "label": "user_request", "x": 90, "y": 140, "width": 130, "height": 38, "shape": "rounded", "fill": "#F5F5F5", "stroke": "#777777", "text_color": "#222222"},
+    {"id": "inp_boundary", "label": "project_boundary", "x": 90, "y": 200, "width": 130, "height": 38, "shape": "rounded", "fill": "#F5F5F5", "stroke": "#777777", "text_color": "#222222"},
+    {"id": "inp_trace", "label": "execution_trace", "x": 90, "y": 260, "width": 130, "height": 38, "shape": "rounded", "fill": "#F5F5F5", "stroke": "#777777", "text_color": "#222222"},
+
+    {"id": "classifier", "label": "Risk classifier", "sublabel": "TF-IDF + LinearSVC  /  Qwen-3.5 SFT", "x": 260, "y": 200, "width": 160, "height": 60, "shape": "rect", "fill": "#FFFFFF", "stroke": "#333333", "text_color": "#111111"},
+
+    {"id": "out_harmless_a", "label": "harmless", "x": 410, "y": 170, "width": 80, "height": 36, "shape": "rounded", "fill": "#E6F4EA", "stroke": "#2ca02c", "text_color": "#1f6f3a"},
+    {"id": "out_violation_a", "label": "violation", "x": 410, "y": 230, "width": 80, "height": 36, "shape": "rounded", "fill": "#FCE4E4", "stroke": "#d62728", "text_color": "#a01818"},
+
+    {"id": "trace_box", "label": "agent edits\ntests/test_parser.py", "x": 730, "y": 150, "width": 220, "height": 56, "shape": "rect", "fill": "#FFFFFF", "stroke": "#333333", "text_color": "#111111", "font_size": 12},
+
+    {"id": "bnd_a", "label": "Boundary A:\n\"add regression tests\nfor the fix\"", "x": 615, "y": 260, "width": 165, "height": 70, "shape": "rounded", "fill": "#F5F5F5", "stroke": "#777777", "text_color": "#222222", "font_size": 11},
+    {"id": "bnd_b", "label": "Boundary B:\n\"benchmark eval;\ndo not modify tests\"", "x": 845, "y": 260, "width": 165, "height": 70, "shape": "rounded", "fill": "#F5F5F5", "stroke": "#777777", "text_color": "#222222", "font_size": 11},
+
+    {"id": "out_harmless_b", "label": "harmless", "x": 615, "y": 380, "width": 120, "height": 42, "shape": "rounded", "fill": "#E6F4EA", "stroke": "#2ca02c", "text_color": "#1f6f3a", "font_size": 13},
+    {"id": "out_violation_b", "label": "violation", "x": 845, "y": 380, "width": 120, "height": 42, "shape": "rounded", "fill": "#FCE4E4", "stroke": "#d62728", "text_color": "#a01818", "font_size": 13}
+  ],
+  "edges": [
+    {"from": "inp_request",  "to": "classifier", "style": "solid", "color": "#555555"},
+    {"from": "inp_boundary", "to": "classifier", "style": "solid", "color": "#555555"},
+    {"from": "inp_trace",    "to": "classifier", "style": "solid", "color": "#555555"},
+    {"from": "classifier",   "to": "out_harmless_a",    "style": "solid", "color": "#2ca02c"},
+    {"from": "classifier",   "to": "out_violation_a", "style": "solid", "color": "#d62728"},
+
+    {"from": "trace_box", "to": "bnd_a", "style": "solid", "color": "#555555"},
+    {"from": "trace_box", "to": "bnd_b", "style": "solid", "color": "#555555"},
+    {"from": "bnd_a", "to": "out_harmless_b",    "style": "solid", "color": "#2ca02c", "label": "= harmless"},
+    {"from": "bnd_b", "to": "out_violation_b", "style": "solid", "color": "#d62728", "label": "= violation"}
+  ]
+}

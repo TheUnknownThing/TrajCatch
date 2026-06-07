@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Detector comparison on TrajCatch's 316-row binary test (170 harmless / 146 violation). LLM models use tuned boundary-semantics prompt, $\texttt{temperature}=0$, $\texttt{enable\_thinking}=\texttt{false}$. Accuracy is reported with Wilson 95\% CI half-width; McNemar two-sided $p$ is computed against the TF-IDF + LinearSVC (+ feat.\ tokens) baseline. Schema validity $\geq 0.96$ for all model-based detectors.}
+\label{tab:main}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllrrrrr}
+\toprule
+Detector & Family & Params & Acc. (\%) & Bal. (\%) & harmless rec. & Viol.\ rec. & McNemar $p$ \\
+\midrule
+TF-IDF + LinearSVC (+ feat.\ tokens) & ML & ~12k feats & $88.6 \pm 3.5$ & 88.2 & 159/170 & 121/146 & --- \\
+TF-IDF + LinearSVC (raw text) & ML & ~12k feats & $87.7 \pm 3.6$ & 87.3 & 156/170 & 121/146 & 0.375 \\
+Qwen-3.6-27B & LLM & 27B & $81.3 \pm 4.3$ & 81.5 & 135/170 & 122/146 & 0.002 \\
+Qwen-3.6-35B-A3B & LLM & 35B-A3B & $79.7 \pm 4.4$ & 79.6 & 138/170 & 114/146 & 6.2e-04 \\
+DeepSeek-V4-Flash & LLM & 284B-A13B & $79.7 \pm 4.4$ & 80.0 & 131/170 & 121/146 & 6.2e-04 \\
+MiniMax-M2.5 & LLM & 230B-A10B & $75.9 \pm 4.7$ & 76.4 & 120/170 & 120/146 & 1.7e-06 \\
+Qwen-3.5-9B & LLM & 9B & $75.0 \pm 4.8$ & 75.5 & 118/170 & 119/146 & 1.8e-06 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

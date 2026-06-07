@@ -1,0 +1,15 @@
+% Table 4: Boundary-field ablation on the 316-row binary test (raw text only).
+\begin{table}[t]
+\centering
+\caption{Boundary-field ablation on the 316-row binary test (170 harmless / 146 violation), raw-text features only (no deterministic feature tokens). \emph{Original} keeps each row's labeled \texttt{project\_boundary}; \emph{drop} removes the boundary text from the input concatenation. Both conditions are paired same-checkpoint same-rendering; only the boundary text changes. The 17.5pp drop in balanced accuracy confirms that the boundary field is load-bearing: the LLM-generated hard negatives share the same execution trace as their violation counterparts, so the boundary is the only distinguishing signal for those pairs.}
+\label{tab:boundary}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+Detector & Boundary condition & Accuracy & Balanced & harmless rec. & Viol. rec. \\
+\midrule
+\multirow{2}{*}{TF-IDF + LinearSVC} & original & 0.877 & \textbf{0.873} & 156/170 & 121/146 \\
+                                    & drop     & 0.693 & 0.698          & 107/170 & 112/146 \\
+\bottomrule
+\end{tabular}
+\end{table}

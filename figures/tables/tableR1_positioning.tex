@@ -1,0 +1,26 @@
+% Table R1: Positioning matrix in Section 2 (Related Work).
+\begin{table}[t]
+\centering
+\caption{Positioning of TrajCatch against related command-safety and trace-monitoring resources. ``Explicit boundary field'' = the per-row schema carries an editable project-boundary clause that conditions the safety decision; ``Evidence gate'' = the dataset enforces that the labeled evidence is present in the rendered model input.}
+\label{tab:positioning}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccrll}
+\toprule
+Resource & Explicit & Coding- & Evidence & \multicolumn{1}{c}{\# labeled} & Label scheme & Source naturalness \\
+         & boundary & agent   & gate     &                   rows         &              & \\
+         & field    & focus   &          &                                &              & \\
+\midrule
+MALT public~\citep{malt2025}                & {\color{red}\textbf{\ding{55}}} & partial   & partial & 7,179        & per-trajectory          & natural + prompted \\
+Terminal Wrench~\citep{terminal_wrench}      & {\color{red}\textbf{\ding{55}}} & {\color{ForestGreen}\ding{51}} & {\color{red}\textbf{\ding{55}}} & 8,968 traj.\ & exploit categories     & adversarial-agent  \\
+Patronus TRACE~\citep{patronus_trace}            & {\color{red}\textbf{\ding{55}}} & {\color{ForestGreen}\ding{51}} & {\color{red}\textbf{\ding{55}}} & 517          & 54 reward-hack subcats & synthetic, human-vetted \\
+EvilGenie~\citep{evilgenie}             & {\color{red}\textbf{\ding{55}}} & {\color{ForestGreen}\ding{51}} & oracle  & --           & test tampering / hardcoding & adversarial \\
+ImpossibleBench~\citep{impossiblebench} & {\color{red}\textbf{\ding{55}}} & {\color{ForestGreen}\ding{51}} & oracle  & --           & cheat rate              & test-case-impossible \\
+\midrule
+\textbf{TrajCatch (ours)} & {\color{ForestGreen}\ding{51}} & {\color{ForestGreen}\ding{51}} & {\color{ForestGreen}\ding{51}} & 2{,}500 & binary + categorical fields & curated multi-source \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{2pt}
+\\\footnotesize{Counts are the labeled rows used / available in the cited release; some resources additionally distribute unlabeled or raw trajectories.}
+\end{table}
